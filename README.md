@@ -8,6 +8,10 @@ Welcome to **Beyond Code.**, my personal developer portfolio showcasing my techn
 
 ---
 
+## 🌐 Portfolio Preview
+
+![Beyond Code Portfolio](screenshot/portfolio.jpeg)
+
 ## 👩‍💻 About
 
 I'm Poojaa Thirunavukarasu, a B.E. Computer Science and Engineering student passionate about software development and building practical technology solutions.
